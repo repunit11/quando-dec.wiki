@@ -25,7 +25,9 @@ git commit -m "メッセージ"
 git push origin feature-〇〇  
 　　　　↓  
 完成したら、githubからpull request  
-  
+
+pull requestは　develop ← feature-○○で行う
+
 これを繰り返す
 
 もし動かない時はこれを試してください  
